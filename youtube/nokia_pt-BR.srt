@@ -1,0 +1,1055 @@
+1
+00:00:00,434 --> 00:00:01,921
+Em dois mil e sete,
+
+2
+00:00:01,900 --> 00:00:04,591
+quase quatro de cada dez celulares vendidos
+
+3
+00:00:04,570 --> 00:00:07,073
+no planeta tinham uma marca: Nokia.
+
+4
+00:00:07,083 --> 00:00:10,044
+Seis anos depois, a empresa vendeu o negócio
+
+5
+00:00:10,015 --> 00:00:12,963
+inteiro de celulares por uma fração do que já
+
+6
+00:00:12,895 --> 00:00:14,029
+tinha valido.
+
+7
+00:00:16,244 --> 00:00:19,064
+Como uma empresa que dominava o mundo perde
+
+8
+00:00:18,964 --> 00:00:20,944
+tudo em tão pouco tempo?
+
+9
+00:00:21,564 --> 00:00:23,484
+A resposta não é falta de dinheiro.
+
+10
+00:00:23,664 --> 00:00:25,364
+Nem falta de engenheiros.
+
+11
+00:00:25,704 --> 00:00:27,704
+E, no final deste vídeo,
+
+12
+00:00:28,064 --> 00:00:30,324
+você vai ver o erro que qualquer negócio,
+
+13
+00:00:30,224 --> 00:00:31,624
+de qualquer tamanho,
+
+14
+00:00:31,524 --> 00:00:33,164
+pode repetir amanhã.
+
+15
+00:00:34,625 --> 00:00:37,145
+Porque a parte mais incrível desta história
+
+16
+00:00:37,045 --> 00:00:40,505
+é esta: a Nokia teve a ideia certa antes de
+
+17
+00:00:40,405 --> 00:00:42,925
+todo mundo. E jogou fora.
+
+18
+00:00:45,938 --> 00:00:48,265
+A história começa longe dos celulares.
+
+19
+00:00:48,290 --> 00:00:50,527
+Em mil oitocentos e sessenta e cinco,
+
+20
+00:00:50,503 --> 00:00:52,021
+no sudoeste da Finlândia,
+
+21
+00:00:52,025 --> 00:00:54,382
+um engenheiro chamado Fredrik Idestam abriu
+
+22
+00:00:54,331 --> 00:00:55,810
+uma fábrica de papel.
+
+23
+00:00:57,625 --> 00:01:00,301
+Pouco depois, ele abriu uma segunda fábrica
+
+24
+00:01:00,267 --> 00:01:02,494
+perto de um rio chamado Nokianvirta,
+
+25
+00:01:02,518 --> 00:01:03,984
+na cidade de Nokia.
+
+26
+00:01:03,987 --> 00:01:05,929
+Foi daí que veio o nome que,
+
+27
+00:01:05,895 --> 00:01:08,718
+um século depois, estaria no bolso de bilhões
+
+28
+00:01:08,684 --> 00:01:09,646
+de pessoas.
+
+29
+00:01:11,261 --> 00:01:12,797
+Durante muito tempo,
+
+30
+00:01:12,791 --> 00:01:15,618
+a Nokia foi tudo, menos tecnologia.
+
+31
+00:01:15,679 --> 00:01:19,259
+Papel. Depois, botas e pneus de borracha.
+
+32
+00:01:19,304 --> 00:01:22,236
+Depois, cabos elétricos e telefônicos.
+
+33
+00:01:22,306 --> 00:01:24,983
+Em mil novecentos e sessenta e sete,
+
+34
+00:01:24,967 --> 00:01:28,236
+as três empresas se juntaram e formaram a Nokia
+
+35
+00:01:28,196 --> 00:01:29,259
+Corporation.
+
+36
+00:01:30,256 --> 00:01:33,436
+Era um conglomerado que fazia de tudo um pouco.
+
+37
+00:01:33,756 --> 00:01:35,836
+E, como quase todo conglomerado,
+
+38
+00:01:35,996 --> 00:01:37,716
+crescia sem um foco claro.
+
+39
+00:01:38,776 --> 00:01:40,016
+Em mais de um momento,
+
+40
+00:01:40,296 --> 00:01:41,656
+chegou perto de quebrar.
+
+41
+00:01:42,181 --> 00:01:44,381
+Então veio a decisão que mudou a história.
+
+42
+00:01:47,461 --> 00:01:49,561
+No começo dos anos noventa,
+
+43
+00:01:49,921 --> 00:01:52,901
+a Nokia resolveu apostar quase tudo em uma coisa
+
+44
+00:01:52,801 --> 00:01:54,821
+só: o telefone celular.
+
+45
+00:01:55,281 --> 00:01:58,161
+E, aos poucos, foi vendendo os outros negócios.
+
+46
+00:01:58,797 --> 00:02:02,037
+Repare nisso, porque vai voltar no final: para
+
+47
+00:02:01,937 --> 00:02:05,157
+virar gigante, a Nokia teve coragem de abandonar
+
+48
+00:02:05,057 --> 00:02:06,877
+negócios que ainda davam dinheiro.
+
+49
+00:02:07,337 --> 00:02:09,497
+Papel, borracha, cabos.
+
+50
+00:02:09,757 --> 00:02:10,997
+Ficou só com o futuro.
+
+51
+00:02:11,658 --> 00:02:12,878
+E o momento ajudou.
+
+52
+00:02:15,438 --> 00:02:18,818
+O padrão digital GSM estava se espalhando pela
+
+53
+00:02:18,718 --> 00:02:19,978
+Europa e pelo mundo.
+
+54
+00:02:20,258 --> 00:02:22,638
+A Nokia estava exatamente no lugar certo,
+
+55
+00:02:22,778 --> 00:02:23,878
+com o produto certo.
+
+56
+00:02:26,855 --> 00:02:29,110
+Em mil novecentos e noventa e oito,
+
+57
+00:02:29,083 --> 00:02:31,843
+a Nokia passou a Motorola e se tornou a maior
+
+58
+00:02:31,794 --> 00:02:34,053
+fabricante de celulares do planeta.
+
+59
+00:02:34,070 --> 00:02:36,869
+Ficaria nesse posto por mais de uma década.
+
+60
+00:02:37,941 --> 00:02:41,072
+Em dois mil, no auge da euforia da internet,
+
+61
+00:02:41,082 --> 00:02:44,393
+a Nokia chegou a valer cerca de duzentos e cinquenta
+
+62
+00:02:44,380 --> 00:02:46,464
+bilhões de dólares na bolsa.
+
+63
+00:02:46,474 --> 00:02:49,597
+Era uma das empresas mais valiosas da Europa.
+
+64
+00:02:51,609 --> 00:02:52,144
+Em dois mil e um, cerca de trinta e sete de
+
+65
+00:02:52,048 --> 00:02:52,525
+cada cem celulares vendidos no mundo tinham
+
+66
+00:02:52,434 --> 00:03:01,774
+o nome Nokia. E ela não vendia só para ricos.
+
+67
+00:03:02,663 --> 00:03:04,312
+Vendia para todo mundo.
+
+68
+00:03:05,536 --> 00:03:08,464
+Você provavelmente lembra do três três dez,
+
+69
+00:03:08,437 --> 00:03:10,895
+o celular que não quebrava nunca.
+
+70
+00:03:10,908 --> 00:03:14,104
+Ele vendeu cerca de cento e vinte e seis milhões
+
+71
+00:03:14,077 --> 00:03:16,989
+de unidades. Mas o campeão foi outro,
+
+72
+00:03:16,978 --> 00:03:19,613
+bem mais simples: o Nokia onze cem.
+
+73
+00:03:20,998 --> 00:03:23,746
+O onze cem vendeu mais de duzentos e cinquenta
+
+74
+00:03:23,727 --> 00:03:25,164
+milhões de unidades.
+
+75
+00:03:25,188 --> 00:03:28,256
+Até hoje, é o celular mais vendido da história,
+
+76
+00:03:28,258 --> 00:03:29,564
+segundo o Guinness.
+
+77
+00:03:29,573 --> 00:03:31,554
+Mais do que qualquer iPhone.
+
+78
+00:03:31,571 --> 00:03:32,918
+Barato, resistente,
+
+79
+00:03:32,935 --> 00:03:35,890
+com lanterna. Pensado para países emergentes,
+
+80
+00:03:35,907 --> 00:03:38,473
+como o Brasil, a Índia e a Nigéria.
+
+81
+00:03:39,813 --> 00:03:41,251
+Em dois mil e cinco,
+
+82
+00:03:41,231 --> 00:03:44,136
+a Nokia chegou à marca de um bilhão de celulares
+
+83
+00:03:44,117 --> 00:03:46,383
+vendidos. E, por coincidência,
+
+84
+00:03:46,415 --> 00:03:49,127
+o aparelho número um bilhão foi justamente um
+
+85
+00:03:49,056 --> 00:03:51,239
+onze cem, comprado na Nigéria.
+
+86
+00:03:52,039 --> 00:03:55,299
+Uma pausa rápida. Se você gosta de entender
+
+87
+00:03:55,199 --> 00:03:58,299
+como empresas gigantes sobem e caem,
+
+88
+00:03:58,479 --> 00:03:59,759
+se inscreva no canal.
+
+89
+00:04:00,259 --> 00:04:02,179
+Toda semana tem uma história nova.
+
+90
+00:04:02,559 --> 00:04:05,599
+Agora, a parte que quase ninguém conhece.
+
+91
+00:04:08,454 --> 00:04:09,899
+Em dois mil e quatro,
+
+92
+00:04:09,885 --> 00:04:12,088
+três anos antes do primeiro iPhone,
+
+93
+00:04:12,081 --> 00:04:14,488
+engenheiros da Nokia mostraram um protótipo
+
+94
+00:04:14,467 --> 00:04:17,046
+de celular com tela grande sensível ao toque
+
+95
+00:04:16,996 --> 00:04:18,454
+e acesso à internet.
+
+96
+00:04:20,552 --> 00:04:22,910
+Segundo um ex-gerente da empresa,
+
+97
+00:04:22,920 --> 00:04:25,294
+em entrevista ao New York Times,
+
+98
+00:04:25,287 --> 00:04:27,636
+o aparelho era caro de produzir,
+
+99
+00:04:27,655 --> 00:04:30,511
+e ninguém sabia se o toque ia pegar.
+
+100
+00:04:30,530 --> 00:04:32,870
+O risco parecia grande demais.
+
+101
+00:04:32,897 --> 00:04:36,173
+E a direção fez o que costumava fazer: engavetou
+
+102
+00:04:36,166 --> 00:04:37,202
+o projeto.
+
+103
+00:04:39,862 --> 00:04:43,160
+No mesmo ano, segundo outro ex-funcionário,
+
+104
+00:04:43,241 --> 00:04:46,888
+a Nokia também recusou a ideia de uma loja online
+
+105
+00:04:46,860 --> 00:04:49,868
+de aplicativos. Quatro anos depois,
+
+106
+00:04:49,877 --> 00:04:53,419
+a Apple lançaria exatamente isso: a App Store.
+
+107
+00:04:54,429 --> 00:04:55,569
+Agora pensa comigo.
+
+108
+00:04:55,969 --> 00:04:59,029
+Por que uma empresa cheia de dinheiro e de engenheiros
+
+109
+00:04:58,929 --> 00:05:02,309
+recusa justamente o produto que ia mudar o mundo?
+
+110
+00:05:02,927 --> 00:05:05,107
+Porque o celular simples dava lucro.
+
+111
+00:05:05,367 --> 00:05:07,967
+Muito lucro. O smartphone era caro,
+
+112
+00:05:07,927 --> 00:05:09,727
+arriscado e ainda não vendia.
+
+113
+00:05:10,007 --> 00:05:13,347
+Segundo uma reportagem do Wall Street Journal,
+
+114
+00:05:13,827 --> 00:05:16,527
+investidores pressionavam por resultado de curto
+
+115
+00:05:16,427 --> 00:05:20,207
+prazo. E quem mandava na empresa era quem trazia
+
+116
+00:05:20,107 --> 00:05:21,207
+o dinheiro de hoje.
+
+117
+00:05:21,806 --> 00:05:25,606
+Esse é o padrão. A empresa líder não perde porque
+
+118
+00:05:25,506 --> 00:05:30,786
+fica burra. Ela perde porque protege o que já
+
+119
+00:05:30,686 --> 00:05:33,626
+dá dinheiro, e o futuro sempre parece pequeno
+
+120
+00:05:33,526 --> 00:05:35,106
+demais para valer o risco.
+
+121
+00:05:38,083 --> 00:05:40,345
+Em janeiro de dois mil e sete,
+
+122
+00:05:40,327 --> 00:05:42,539
+a Apple apresentou o iPhone.
+
+123
+00:05:42,571 --> 00:05:45,998
+Naquele ano, a Nokia ainda vendia cerca de quatro
+
+124
+00:05:45,964 --> 00:05:48,915
+em cada dez celulares do mundo e valia mais
+
+125
+00:05:48,864 --> 00:05:51,788
+de cento e cinquenta bilhões de dólares.
+
+126
+00:05:51,819 --> 00:05:54,150
+Por fora, nada tinha mudado.
+
+127
+00:05:55,161 --> 00:05:58,061
+Muita gente no setor olhou para o iPhone e viu
+
+128
+00:05:57,961 --> 00:06:00,041
+um aparelho caro, sem teclado,
+
+129
+00:05:59,941 --> 00:06:03,081
+com bateria fraca, de uma empresa que nunca
+
+130
+00:06:02,981 --> 00:06:04,081
+tinha feito celular.
+
+131
+00:06:04,461 --> 00:06:06,621
+E a Nokia tinha razão em quase tudo.
+
+132
+00:06:07,001 --> 00:06:08,901
+Só errou no que importava.
+
+133
+00:06:10,435 --> 00:06:13,375
+Porque a briga não era mais sobre o aparelho.
+
+134
+00:06:13,475 --> 00:06:16,295
+Era sobre o sistema e os aplicativos.
+
+135
+00:06:16,955 --> 00:06:19,135
+Quem tivesse mais desenvolvedores,
+
+136
+00:06:19,035 --> 00:06:21,935
+ganhava. E o sistema da Nokia,
+
+137
+00:06:22,195 --> 00:06:24,995
+o Symbian, tinha sido pensado para outra época.
+
+138
+00:06:28,047 --> 00:06:29,592
+Em dois mil e oito,
+
+139
+00:06:29,574 --> 00:06:32,629
+o Google lançou o Android e passou a entregá-lo
+
+140
+00:06:32,627 --> 00:06:34,962
+para quase todos os fabricantes.
+
+141
+00:06:35,025 --> 00:06:39,023
+Samsung, LG, Motorola e HTC ganharam de presente
+
+142
+00:06:39,005 --> 00:06:40,555
+um sistema moderno.
+
+143
+00:06:40,586 --> 00:06:43,635
+A Nokia agora brigava contra a Apple por cima
+
+144
+00:06:43,584 --> 00:06:46,350
+e contra o resto do mundo por baixo.
+
+145
+00:06:47,684 --> 00:06:50,185
+No terceiro trimestre de dois mil e dez,
+
+146
+00:06:50,149 --> 00:06:52,875
+a Nokia ainda tinha vinte e oito por cento do
+
+147
+00:06:52,803 --> 00:06:54,124
+mercado de celulares,
+
+148
+00:06:54,131 --> 00:06:57,340
+e a Apple só três. Parece uma vitória folgada.
+
+149
+00:06:57,354 --> 00:06:59,367
+Mas a Apple ficava com o lucro,
+
+150
+00:06:59,345 --> 00:07:01,424
+e a Nokia ficava com o volume.
+
+151
+00:07:02,810 --> 00:07:04,725
+Em dezembro de dois mil e dez,
+
+152
+00:07:04,687 --> 00:07:07,197
+o Android passou o Symbian e virou o sistema
+
+153
+00:07:07,159 --> 00:07:09,406
+de smartphone mais vendido do mundo.
+
+154
+00:07:09,402 --> 00:07:12,123
+Foi o sinal de que a liderança da Nokia já era
+
+155
+00:07:12,057 --> 00:07:13,283
+coisa do passado.
+
+156
+00:07:14,750 --> 00:07:16,927
+Em fevereiro de dois mil e onze,
+
+157
+00:07:16,902 --> 00:07:18,721
+o novo presidente da Nokia,
+
+158
+00:07:18,704 --> 00:07:20,035
+vindo da Microsoft,
+
+159
+00:07:20,055 --> 00:07:23,050
+mandou um memorando para todos os funcionários.
+
+160
+00:07:23,108 --> 00:07:25,980
+Ele comparava a empresa a um homem em cima de
+
+161
+00:07:25,910 --> 00:07:28,272
+uma plataforma de petróleo em chamas,
+
+162
+00:07:28,262 --> 00:07:29,951
+no meio do mar gelado.
+
+163
+00:07:29,964 --> 00:07:31,410
+A saída era pular.
+
+164
+00:07:32,374 --> 00:07:34,534
+No texto, ele admitia que,
+
+165
+00:07:34,794 --> 00:07:37,214
+quatro anos depois do primeiro iPhone,
+
+166
+00:07:37,854 --> 00:07:40,454
+a Nokia ainda não tinha um produto à altura.
+
+167
+00:07:40,934 --> 00:07:42,994
+O memorando vazou para a imprensa.
+
+168
+00:07:43,294 --> 00:07:45,614
+E o mercado inteiro leu que os celulares da
+
+169
+00:07:45,514 --> 00:07:47,014
+Nokia estavam condenados.
+
+170
+00:07:47,688 --> 00:07:50,428
+O pulo veio logo em seguida: a Nokia anunciou
+
+171
+00:07:50,328 --> 00:07:52,888
+uma aliança com a Microsoft e passou a usar
+
+172
+00:07:52,788 --> 00:07:55,048
+o Windows Phone como sistema principal.
+
+173
+00:07:55,388 --> 00:07:57,928
+Nem o Android, que já liderava,
+
+174
+00:07:58,308 --> 00:07:59,628
+nem o próprio sistema.
+
+175
+00:08:00,319 --> 00:08:03,199
+O problema é que, entre o anúncio e os novos
+
+176
+00:08:03,099 --> 00:08:04,819
+aparelhos chegarem às lojas,
+
+177
+00:08:05,199 --> 00:08:08,759
+passaram meses. E quem compra hoje um celular
+
+178
+00:08:08,659 --> 00:08:11,719
+de um sistema que a própria empresa disse que
+
+179
+00:08:11,619 --> 00:08:15,039
+vai abandonar? As vendas despencaram antes do
+
+180
+00:08:14,939 --> 00:08:16,459
+substituto ficar pronto.
+
+181
+00:08:17,011 --> 00:08:19,391
+E o Windows Phone nunca pegou.
+
+182
+00:08:19,971 --> 00:08:21,451
+Tinha poucos aplicativos.
+
+183
+00:08:21,631 --> 00:08:22,931
+Com poucos clientes,
+
+184
+00:08:23,051 --> 00:08:24,911
+os desenvolvedores não vinham.
+
+185
+00:08:26,691 --> 00:08:30,411
+E sem aplicativos, os clientes também não vinham.
+
+186
+00:08:30,751 --> 00:08:32,251
+Um círculo que não fechava.
+
+187
+00:08:37,436 --> 00:08:38,910
+Em dois mil e sete,
+
+188
+00:08:38,888 --> 00:08:41,601
+cerca de metade dos smartphones vendidos no
+
+189
+00:08:41,533 --> 00:08:44,451
+mundo eram Nokia. Em dois mil e treze,
+
+190
+00:08:44,436 --> 00:08:46,605
+eram cerca de três por cento.
+
+191
+00:08:49,036 --> 00:08:51,758
+O valor de mercado acompanhou a queda.
+
+192
+00:08:51,768 --> 00:08:54,568
+De cerca de duzentos e cinquenta bilhões de
+
+193
+00:08:54,500 --> 00:08:57,366
+dólares em dois mil para uns dezenove bilhões
+
+194
+00:08:57,337 --> 00:08:59,008
+em dois mil e treze.
+
+195
+00:08:59,018 --> 00:09:01,448
+Mais de noventa por cento do valor,
+
+196
+00:09:01,435 --> 00:09:02,338
+evaporado.
+
+197
+00:09:04,702 --> 00:09:07,781
+Em três de setembro de dois mil e treze,
+
+198
+00:09:07,776 --> 00:09:11,145
+a Nokia anunciou a venda do negócio de celulares
+
+199
+00:09:11,140 --> 00:09:14,410
+para a Microsoft por sete vírgula dois bilhões
+
+200
+00:09:14,388 --> 00:09:18,024
+de dólares. A marca que tinha ensinado o mundo
+
+201
+00:09:17,984 --> 00:09:21,350
+a usar celular saía do negócio de celulares.
+
+202
+00:09:22,832 --> 00:09:25,559
+E para a Microsoft também não deu certo.
+
+203
+00:09:25,562 --> 00:09:27,573
+Em julho de dois mil e quinze,
+
+204
+00:09:27,560 --> 00:09:30,249
+ela reconheceu uma perda de sete vírgula seis
+
+205
+00:09:30,192 --> 00:09:32,398
+bilhões de dólares ligada à compra,
+
+206
+00:09:32,386 --> 00:09:34,606
+praticamente tudo o que tinha pago,
+
+207
+00:09:34,579 --> 00:09:37,175
+e anunciou o corte de sete mil e oitocentas
+
+208
+00:09:37,163 --> 00:09:39,812
+vagas, a maioria na área de celulares.
+
+209
+00:09:42,249 --> 00:09:45,169
+Ou seja: um dos maiores negócios da história
+
+210
+00:09:45,069 --> 00:09:47,949
+da tecnologia terminou mal para os dois lados.
+
+211
+00:09:48,309 --> 00:09:49,829
+A Nokia perdeu o mercado.
+
+212
+00:09:50,449 --> 00:09:52,309
+A Microsoft perdeu o dinheiro.
+
+213
+00:09:55,399 --> 00:09:57,262
+Só que tem uma reviravolta.
+
+214
+00:09:57,309 --> 00:09:59,427
+Se você acha que a Nokia acabou,
+
+215
+00:09:59,416 --> 00:10:02,509
+está errado. Ela só saiu de um lugar que você
+
+216
+00:10:02,453 --> 00:10:05,460
+via, e foi para um lugar que você não vê.
+
+217
+00:10:06,633 --> 00:10:08,673
+Em dois mil e vinte e cinco,
+
+218
+00:10:08,659 --> 00:10:11,389
+a Nokia vendeu dezenove vírgula nove bilhões
+
+219
+00:10:11,359 --> 00:10:14,277
+de euros e tinha cerca de setenta e oito mil
+
+220
+00:10:14,216 --> 00:10:16,847
+funcionários. Não vendendo celulares,
+
+221
+00:10:16,864 --> 00:10:19,304
+mas equipamentos de rede: as antenas,
+
+222
+00:10:19,305 --> 00:10:22,079
+os cabos e os sistemas que fazem a internet
+
+223
+00:10:22,057 --> 00:10:23,819
+e o celular funcionarem.
+
+224
+00:10:25,887 --> 00:10:27,763
+Segundo a própria empresa,
+
+225
+00:10:27,771 --> 00:10:30,907
+mais de quatro vírgula quatro bilhões de linhas
+
+226
+00:10:30,873 --> 00:10:34,292
+de celular no mundo passam por redes da Nokia.
+
+227
+00:10:34,308 --> 00:10:35,907
+Talvez o seu celular,
+
+228
+00:10:35,915 --> 00:10:38,447
+agora, esteja usando uma delas.
+
+229
+00:10:39,829 --> 00:10:41,938
+E repare que, para sobreviver,
+
+230
+00:10:41,960 --> 00:10:45,166
+ela fez de novo o que tinha feito em mil novecentos
+
+231
+00:10:45,158 --> 00:10:47,975
+e noventa e dois: largou um negócio enorme e
+
+232
+00:10:47,898 --> 00:10:49,566
+apostou tudo em outro.
+
+233
+00:10:49,573 --> 00:10:52,693
+A coragem que faltou em dois mil e quatro apareceu
+
+234
+00:10:52,669 --> 00:10:54,314
+tarde, mas apareceu.
+
+235
+00:10:56,653 --> 00:10:58,297
+Desde dois mil e dezesseis,
+
+236
+00:10:58,299 --> 00:11:00,867
+os celulares com a marca Nokia que você ainda
+
+237
+00:11:00,815 --> 00:11:03,296
+vê nas lojas são feitos por outra empresa,
+
+238
+00:11:03,285 --> 00:11:06,145
+a HMD, criada por ex-executivos da Nokia,
+
+239
+00:11:06,120 --> 00:11:07,915
+que paga para usar o nome.
+
+240
+00:11:11,372 --> 00:11:14,092
+A lição da Nokia é esta: quem protege o que
+
+241
+00:11:14,029 --> 00:11:16,957
+já dá dinheiro hoje perde o que vai dar dinheiro
+
+242
+00:11:16,931 --> 00:11:19,380
+amanhã. A Nokia tinha o protótipo,
+
+243
+00:11:19,390 --> 00:11:21,185
+tinha a loja de aplicativos,
+
+244
+00:11:21,211 --> 00:11:23,694
+tinha o dinheiro e tinha os clientes.
+
+245
+00:11:23,719 --> 00:11:26,422
+Faltou coragem de competir com ela mesma.
+
+246
+00:11:27,395 --> 00:11:29,375
+O iPhone não matou a Nokia.
+
+247
+00:11:29,795 --> 00:11:32,595
+A demora matou. Quatro anos entre o primeiro
+
+248
+00:11:32,495 --> 00:11:34,475
+iPhone e a decisão de mudar.
+
+249
+00:11:35,175 --> 00:11:36,915
+No mercado de tecnologia,
+
+250
+00:11:37,115 --> 00:11:39,155
+quatro anos é uma eternidade.
+
+251
+00:11:39,690 --> 00:11:42,430
+Então, faça três perguntas para o seu negócio.
+
+252
+00:11:42,870 --> 00:11:45,610
+Qual ideia você recusou só porque era cara ou
+
+253
+00:11:45,510 --> 00:11:48,650
+arriscada? O produto que paga as suas contas
+
+254
+00:11:48,550 --> 00:11:50,690
+hoje ainda vai vender daqui a cinco anos?
+
+255
+00:11:51,170 --> 00:11:54,730
+E, na sua empresa, quem decide: o lucro de hoje
+
+256
+00:11:54,630 --> 00:11:56,050
+ou o cliente de amanhã?
+
+257
+00:11:58,197 --> 00:12:00,377
+E você, qual foi o seu primeiro celular?
+
+258
+00:12:00,957 --> 00:12:03,597
+Aposto que muita gente vai responder Nokia.
+
+259
+00:12:03,877 --> 00:12:05,237
+Me conta nos comentários.
+
+260
+00:12:05,757 --> 00:12:08,577
+E se inscreva no Vetor Estratégico para mais
+
+261
+00:12:08,477 --> 00:12:10,157
+histórias reais de empresas.
+
+262
+00:12:11,177 --> 00:12:14,697
+Na próxima semana, a história de uma marca brasileira
+
+263
+00:12:14,597 --> 00:12:17,657
+que fez o contrário: pegou um produto barato
+
+264
+00:12:17,557 --> 00:12:19,397
+e transformou em marca global.
