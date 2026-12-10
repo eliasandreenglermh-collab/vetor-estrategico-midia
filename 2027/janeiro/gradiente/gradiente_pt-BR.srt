@@ -1,0 +1,863 @@
+1
+00:00:00,357 --> 00:00:03,943
+Março de dois mil. Sete anos antes de Steve
+
+2
+00:00:03,906 --> 00:00:05,652
+Jobs subir ao palco,
+
+3
+00:00:05,651 --> 00:00:08,963
+uma empresa brasileira pediu o registro de um
+
+4
+00:00:08,900 --> 00:00:10,239
+nome: iPhone.
+
+5
+00:00:11,604 --> 00:00:13,555
+A empresa era a Gradiente.
+
+6
+00:00:13,596 --> 00:00:15,348
+A mesma do som da sala,
+
+7
+00:00:15,327 --> 00:00:18,178
+do Atari e do videogame da sua infância.
+
+8
+00:00:18,211 --> 00:00:21,670
+Sete anos depois, a Apple lançou o iPhone dela.
+
+9
+00:00:21,673 --> 00:00:24,917
+E a Gradiente? Acabou com uma dívida de quase
+
+10
+00:00:24,872 --> 00:00:26,435
+um bilhão de reais.
+
+11
+00:00:27,911 --> 00:00:30,648
+Como uma gigante que tinha o nome mais valioso
+
+12
+00:00:30,613 --> 00:00:33,225
+da tecnologia na mão foi parar em recuperação
+
+13
+00:00:33,219 --> 00:00:36,357
+judicial? E por que essa briga com a Apple ainda
+
+14
+00:00:36,308 --> 00:00:38,499
+não acabou? Fica até o final,
+
+15
+00:00:38,479 --> 00:00:41,190
+porque a resposta tem uma lição que vale para
+
+16
+00:00:41,133 --> 00:00:42,372
+qualquer negócio.
+
+17
+00:00:48,100 --> 00:00:50,987
+A Gradiente nasceu em mil novecentos e sessenta
+
+18
+00:00:50,964 --> 00:00:52,770
+e quatro, em São Paulo,
+
+19
+00:00:52,754 --> 00:00:55,621
+fundada por estudantes de engenharia da USP.
+
+20
+00:00:55,567 --> 00:00:58,592
+Começou fabricando aparelhos de som.
+
+21
+00:00:59,459 --> 00:01:01,459
+E nasceu num Brasil muito diferente.
+
+22
+00:01:02,039 --> 00:01:05,199
+Importar eletrônicos era difícil e caro.
+
+23
+00:01:05,579 --> 00:01:08,019
+O governo protegia a indústria nacional.
+
+24
+00:01:08,719 --> 00:01:11,499
+Quem fabricasse aqui dentro tinha um mercado
+
+25
+00:01:11,399 --> 00:01:13,639
+inteiro quase só para si.
+
+26
+00:01:14,190 --> 00:01:17,430
+Pouco depois, a empresa foi comprada pelo empresário
+
+27
+00:01:17,330 --> 00:01:19,690
+Émile Staub, e o filho dele,
+
+28
+00:01:19,910 --> 00:01:22,170
+Eugênio Staub, assumiu o comando.
+
+29
+00:01:22,570 --> 00:01:25,610
+Ele ficaria à frente da Gradiente por décadas.
+
+30
+00:01:26,507 --> 00:01:29,304
+Nos anos setenta, a Gradiente levou a produção
+
+31
+00:01:29,275 --> 00:01:31,151
+para a Zona Franca de Manaus,
+
+32
+00:01:31,137 --> 00:01:32,697
+com incentivos fiscais.
+
+33
+00:01:32,712 --> 00:01:35,372
+E foi às compras: em mil novecentos e setenta
+
+34
+00:01:35,336 --> 00:01:37,300
+e nove, incorporou a Polyvox,
+
+35
+00:01:37,293 --> 00:01:39,789
+a maior concorrente no mercado de som.
+
+36
+00:01:41,770 --> 00:01:43,649
+Amplificador, toca-discos,
+
+37
+00:01:43,688 --> 00:01:45,389
+toca-fitas e, depois,
+
+38
+00:01:45,388 --> 00:01:47,763
+o mini system. Durante anos,
+
+39
+00:01:47,745 --> 00:01:50,638
+ter um aparelho Gradiente na sala era sinal
+
+40
+00:01:50,596 --> 00:01:53,494
+de que a família tinha subido na vida.
+
+41
+00:01:57,639 --> 00:01:59,958
+Em mil novecentos e oitenta e três,
+
+42
+00:01:59,932 --> 00:02:01,231
+através da Polyvox,
+
+43
+00:02:01,229 --> 00:02:04,033
+a Gradiente lançou no Brasil o Atari dois mil
+
+44
+00:02:03,970 --> 00:02:05,496
+e seiscentos oficial.
+
+45
+00:02:05,516 --> 00:02:08,428
+Para muita gente, foi o primeiro videogame da
+
+46
+00:02:08,357 --> 00:02:09,008
+vida.
+
+47
+00:02:11,673 --> 00:02:13,733
+Depois veio o Phantom System,
+
+48
+00:02:14,153 --> 00:02:16,153
+uma versão nacional do Nintendinho.
+
+49
+00:02:16,373 --> 00:02:17,733
+Não era licenciado,
+
+50
+00:02:18,093 --> 00:02:20,293
+mas virou o clone mais popular do país.
+
+51
+00:02:21,782 --> 00:02:24,393
+Em mil novecentos e noventa e três,
+
+52
+00:02:24,378 --> 00:02:28,124
+a Gradiente se juntou à Estrela e criou a Playtronic,
+
+53
+00:02:28,159 --> 00:02:31,518
+para trazer a Nintendo oficialmente ao Brasil.
+
+54
+00:02:31,545 --> 00:02:34,848
+Super Nintendo, Nintendo sessenta e quatro.
+
+55
+00:02:34,875 --> 00:02:36,680
+Tudo passava por ela.
+
+56
+00:02:37,619 --> 00:02:39,479
+Agora repara num detalhe,
+
+57
+00:02:39,439 --> 00:02:41,199
+porque ele explica o resto da história.
+
+58
+00:02:41,559 --> 00:02:44,159
+A Gradiente era ótima em fabricar e vender aqui
+
+59
+00:02:44,059 --> 00:02:47,219
+dentro. Mas a tecnologia quase sempre era dos
+
+60
+00:02:47,119 --> 00:02:49,959
+outros: da Atari, da Nintendo e,
+
+61
+00:02:49,859 --> 00:02:51,399
+logo depois, da Nokia.
+
+62
+00:02:52,075 --> 00:02:55,155
+Rapidinho: se você gosta de entender por que
+
+63
+00:02:55,055 --> 00:02:57,615
+empresas gigantes ganham e perdem tudo,
+
+64
+00:02:57,855 --> 00:02:59,015
+se inscreva no canal.
+
+65
+00:02:59,515 --> 00:03:01,815
+Toda semana tem uma história real nova.
+
+66
+00:03:02,095 --> 00:03:03,955
+Agora, a parte do iPhone.
+
+67
+00:03:08,067 --> 00:03:09,748
+No fim dos anos noventa,
+
+68
+00:03:09,747 --> 00:03:12,426
+a Gradiente era sócia da Nokia numa fábrica
+
+69
+00:03:12,394 --> 00:03:14,111
+de celulares em Manaus.
+
+70
+00:03:14,126 --> 00:03:16,952
+Os celulares da marca chegaram a ter vinte e
+
+71
+00:03:16,875 --> 00:03:19,426
+cinco por cento do mercado brasileiro.
+
+72
+00:03:20,266 --> 00:03:20,756
+Em dois mil, a Gradiente planejou um celular
+
+73
+00:03:20,665 --> 00:03:20,982
+com acesso à internet.
+
+74
+00:03:21,438 --> 00:03:24,404
+Um telefone de internet.
+
+75
+00:03:25,220 --> 00:03:26,524
+Em inglês, internet fone.
+
+76
+00:03:27,534 --> 00:03:30,960
+Abreviando: iPhone.
+
+77
+00:03:32,063 --> 00:03:34,157
+Em vinte de março de dois mil,
+
+78
+00:03:34,125 --> 00:03:35,909
+a Gradiente pediu ao INPI,
+
+79
+00:03:35,885 --> 00:03:38,358
+o órgão que registra marcas no Brasil,
+
+80
+00:03:38,349 --> 00:03:40,742
+o registro de G Gradiente iPhone.
+
+81
+00:03:40,763 --> 00:03:43,005
+A Apple ainda nem vendia celular.
+
+82
+00:03:45,393 --> 00:03:47,177
+Só que, naquele mesmo ano,
+
+83
+00:03:47,140 --> 00:03:49,694
+a Gradiente vendeu a sua parte no negócio de
+
+84
+00:03:49,622 --> 00:03:52,186
+celulares para a Nokia e saiu do mercado.
+
+85
+00:03:52,196 --> 00:03:54,367
+O pedido ficou na gaveta do INPI.
+
+86
+00:03:54,357 --> 00:03:55,161
+Esperando.
+
+87
+00:03:58,038 --> 00:04:00,142
+Em janeiro de dois mil e sete,
+
+88
+00:04:00,119 --> 00:04:03,445
+Steve Jobs subiu ao palco e apresentou o iPhone.
+
+89
+00:04:03,467 --> 00:04:05,541
+O celular que mudou o mundo.
+
+90
+00:04:05,547 --> 00:04:08,542
+Com o mesmo nome que estava parado no INPI.
+
+91
+00:04:10,569 --> 00:04:12,928
+E em janeiro de dois mil e oito,
+
+92
+00:04:12,907 --> 00:04:14,825
+oito anos depois do pedido,
+
+93
+00:04:14,820 --> 00:04:17,593
+o INPI concedeu o registro à Gradiente.
+
+94
+00:04:17,637 --> 00:04:19,418
+A empresa brasileira era,
+
+95
+00:04:19,390 --> 00:04:22,394
+no papel, dona da marca G Gradiente iPhone
+
+96
+00:04:22,366 --> 00:04:23,356
+no Brasil.
+
+97
+00:04:24,417 --> 00:04:27,097
+Parece o melhor bilhete de loteria da história
+
+98
+00:04:26,997 --> 00:04:29,157
+dos negócios, né? Mas,
+
+99
+00:04:29,057 --> 00:04:30,897
+quando o registro saiu,
+
+100
+00:04:31,237 --> 00:04:33,197
+a Gradiente já estava afundando.
+
+101
+00:04:36,766 --> 00:04:39,846
+Nos anos noventa, o Brasil abriu as importações.
+
+102
+00:04:40,386 --> 00:04:43,046
+Os eletrônicos da Ásia chegaram mais baratos
+
+103
+00:04:42,946 --> 00:04:44,626
+e, muitas vezes, melhores.
+
+104
+00:04:45,226 --> 00:04:48,006
+A proteção que tinha feito a Gradiente crescer
+
+105
+00:04:47,906 --> 00:04:48,886
+simplesmente acabou.
+
+106
+00:04:49,569 --> 00:04:52,169
+E aí aquele padrão cobrou o preço.
+
+107
+00:04:52,769 --> 00:04:55,549
+Quem cria a tecnologia consegue competir em
+
+108
+00:04:55,449 --> 00:04:58,249
+qualquer mercado. Quem só monta a tecnologia
+
+109
+00:04:58,149 --> 00:05:00,309
+dos outros, quando a cerca cai,
+
+110
+00:05:00,529 --> 00:05:02,209
+passa a disputar só no preço.
+
+111
+00:05:04,103 --> 00:05:05,683
+No fim dos anos noventa,
+
+112
+00:05:06,023 --> 00:05:08,583
+a Gradiente ainda faturava cerca de um bilhão
+
+113
+00:05:08,483 --> 00:05:12,043
+de reais por ano. Mas o dólar disparou e os
+
+114
+00:05:11,943 --> 00:05:14,043
+componentes, que vinham de fora,
+
+115
+00:05:14,323 --> 00:05:15,843
+ficaram muito mais caros.
+
+116
+00:05:16,800 --> 00:05:18,196
+Vieram os prejuízos.
+
+117
+00:05:18,224 --> 00:05:20,762
+Cento e dez milhões em dois mil e um.
+
+118
+00:05:20,740 --> 00:05:23,548
+Cento e oitenta milhões em dois mil e três.
+
+119
+00:05:23,540 --> 00:05:24,898
+Em dois mil e três,
+
+120
+00:05:24,869 --> 00:05:27,305
+a parceria com a Nintendo também acabou,
+
+121
+00:05:27,290 --> 00:05:29,540
+por causa do dólar e da pirataria.
+
+122
+00:05:31,672 --> 00:05:34,618
+E a empresa começou a entrar e sair de mercados.
+
+123
+00:05:34,634 --> 00:05:37,147
+Saiu dos celulares quando tinha vinte e cinco
+
+124
+00:05:37,095 --> 00:05:38,544
+por cento do mercado.
+
+125
+00:05:38,553 --> 00:05:40,120
+Voltou alguns anos depois,
+
+126
+00:05:40,102 --> 00:05:43,016
+quando os concorrentes já estavam muito à frente.
+
+127
+00:05:44,281 --> 00:05:47,109
+A crise chegou ao pico em dois mil e sete.
+
+128
+00:05:47,102 --> 00:05:49,613
+A dívida passava de quatrocentos milhões de
+
+129
+00:05:49,541 --> 00:05:51,332
+reais. A fábrica parou,
+
+130
+00:05:51,311 --> 00:05:53,297
+os funcionários foram dispensados,
+
+131
+00:05:53,319 --> 00:05:55,930
+e a empresa tentou um acordo com os credores
+
+132
+00:05:55,902 --> 00:05:57,130
+fora da Justiça.
+
+133
+00:06:01,437 --> 00:06:04,406
+No Brasil, quem registra uma marca e não usa
+
+134
+00:06:04,345 --> 00:06:06,049
+pode perder o registro.
+
+135
+00:06:06,079 --> 00:06:08,092
+Então, em dois mil e doze,
+
+136
+00:06:08,068 --> 00:06:10,902
+com o nome trocado para IGB Eletrônica,
+
+137
+00:06:10,925 --> 00:06:13,307
+a Gradiente fez uma jogada ousada.
+
+138
+00:06:14,640 --> 00:06:17,538
+Em dezoito de dezembro de dois mil e doze,
+
+139
+00:06:17,517 --> 00:06:20,033
+lançou o Gradiente iPhone Neo One.
+
+140
+00:06:20,027 --> 00:06:21,647
+Um celular com Android,
+
+141
+00:06:21,649 --> 00:06:24,680
+tela de três vírgula sete polegadas e processador
+
+142
+00:06:24,682 --> 00:06:26,463
+de setecentos megahertz.
+
+143
+00:06:26,513 --> 00:06:29,222
+Por quinhentos e noventa e nove reais.
+
+144
+00:06:30,676 --> 00:06:34,002
+Isso mesmo: o iPhone brasileiro rodava o sistema
+
+145
+00:06:33,979 --> 00:06:36,759
+do Google, o maior rival da Apple.
+
+146
+00:06:36,770 --> 00:06:38,598
+E em dois mil e treze,
+
+147
+00:06:38,592 --> 00:06:41,731
+o INPI negou um pedido da Apple para registrar
+
+148
+00:06:41,725 --> 00:06:43,861
+a marca iPhone no Brasil.
+
+149
+00:06:43,889 --> 00:06:45,920
+A notícia rodou o mundo.
+
+150
+00:06:46,935 --> 00:06:50,155
+A Apple entrou na Justiça pedindo a anulação
+
+151
+00:06:50,055 --> 00:06:51,635
+do registro da Gradiente.
+
+152
+00:06:52,415 --> 00:06:56,495
+E venceu nas primeiras instâncias: os tribunais
+
+153
+00:06:56,395 --> 00:06:59,075
+entenderam que a Gradiente podia usar a marca
+
+154
+00:06:58,975 --> 00:07:02,095
+dela, mas sem exclusividade sobre a palavra
+
+155
+00:07:01,995 --> 00:07:03,215
+iPhone sozinha.
+
+156
+00:07:04,890 --> 00:07:06,377
+Em dois mil e dezoito,
+
+157
+00:07:06,370 --> 00:07:09,303
+o STJ decidiu que o registro da Gradiente
+
+158
+00:07:09,282 --> 00:07:11,628
+não impedia a Apple de usar o nome.
+
+159
+00:07:11,621 --> 00:07:13,504
+Em dois mil e vinte e cinco,
+
+160
+00:07:13,483 --> 00:07:16,349
+em outro processo, a Gradiente venceu por cinco
+
+161
+00:07:16,299 --> 00:07:17,070
+a zero.
+
+162
+00:07:18,221 --> 00:07:20,213
+A briga chegou ao Supremo.
+
+163
+00:07:20,240 --> 00:07:22,280
+Em dois mil e vinte e três,
+
+164
+00:07:22,259 --> 00:07:23,691
+no plenário virtual,
+
+165
+00:07:23,694 --> 00:07:26,135
+a Apple abriu cinco votos a três.
+
+166
+00:07:26,138 --> 00:07:29,084
+Mas o relator pediu que o caso fosse para o
+
+167
+00:07:29,008 --> 00:07:31,998
+plenário físico, e o julgamento recomeçou do
+
+168
+00:07:31,930 --> 00:07:32,617
+zero.
+
+169
+00:07:34,709 --> 00:07:36,956
+Até outubro de dois mil e vinte e seis,
+
+170
+00:07:36,920 --> 00:07:39,609
+o Supremo ainda não tinha dado a decisão final.
+
+171
+00:07:39,598 --> 00:07:41,969
+São vinte e seis anos desde aquele pedido no
+
+172
+00:07:41,894 --> 00:07:42,464
+INPI.
+
+173
+00:07:46,770 --> 00:07:48,873
+Enquanto a briga se arrastava,
+
+174
+00:07:48,895 --> 00:07:51,941
+a conta chegou. Em dois mil e dezoito,
+
+175
+00:07:51,947 --> 00:07:55,273
+a Gradiente pediu recuperação judicial com novecentos
+
+176
+00:07:55,271 --> 00:07:58,420
+e setenta e seis vírgula cinco milhões de reais
+
+177
+00:07:58,378 --> 00:08:01,227
+em dívidas e trezentos e doze credores.
+
+178
+00:08:02,566 --> 00:08:04,600
+Em dois mil e vinte e três,
+
+179
+00:08:04,579 --> 00:08:07,299
+a empresa saiu da recuperação judicial.
+
+180
+00:08:07,334 --> 00:08:09,796
+Depois de vender ativos e renegociar,
+
+181
+00:08:09,823 --> 00:08:12,924
+pagou cento e trinta e oito vírgula oito milhões
+
+182
+00:08:12,895 --> 00:08:14,608
+de reais aos credores.
+
+183
+00:08:15,666 --> 00:08:19,486
+E hoje? A Gradiente não fabrica mais eletrônicos.
+
+184
+00:08:20,826 --> 00:08:24,306
+A principal receita vem do aluguel dos galpões
+
+185
+00:08:24,206 --> 00:08:26,326
+das antigas fábricas em Manaus.
+
+186
+00:08:26,846 --> 00:08:30,186
+A família Staub agora aposta em energia solar.
+
+187
+00:08:30,857 --> 00:08:32,857
+A empresa que fez o som da sala,
+
+188
+00:08:33,137 --> 00:08:36,957
+o Atari e o Phantom System virou uma lembrança.
+
+189
+00:08:38,197 --> 00:08:41,657
+E o nome mais famoso da tecnologia ficou com
+
+190
+00:08:41,557 --> 00:08:43,197
+quem construiu o produto,
+
+191
+00:08:43,557 --> 00:08:45,557
+não com quem chegou primeiro no cartório.
+
+192
+00:08:49,072 --> 00:08:51,535
+A primeira lição: registro não é marca.
+
+193
+00:08:52,232 --> 00:08:54,381
+Marca é o que o cliente lembra quando pensa
+
+194
+00:08:54,323 --> 00:08:57,129
+num produto. A Gradiente tinha o papel.
+
+195
+00:08:57,932 --> 00:08:59,156
+A Apple tinha o produto,
+
+196
+00:08:59,128 --> 00:09:00,839
+e o mundo inteiro lembrava dele.
+
+197
+00:09:01,543 --> 00:09:04,763
+A segunda: proteção não é vantagem competitiva.
+
+198
+00:09:05,083 --> 00:09:07,743
+A Gradiente cresceu atrás de uma cerca.
+
+199
+00:09:08,103 --> 00:09:09,503
+Quando a cerca caiu,
+
+200
+00:09:09,703 --> 00:09:12,763
+faltava o que só ela tivesse: tecnologia própria.
+
+201
+00:09:13,464 --> 00:09:17,584
+E a terceira: sair e voltar de mercado custa
+
+202
+00:09:18,444 --> 00:09:21,724
+caro. A Gradiente saiu dos celulares com um
+
+203
+00:09:21,624 --> 00:09:23,264
+quarto do mercado e,
+
+204
+00:09:23,484 --> 00:09:25,784
+quando voltou, o jogo era outro.
+
+205
+00:09:26,584 --> 00:09:29,604
+Então, faça três perguntas para o seu negócio.
+
+206
+00:09:32,044 --> 00:09:35,844
+Se a proteção que você tem hoje acabasse amanhã,
+
+207
+00:09:36,184 --> 00:09:38,484
+o seu diferencial continuaria de pé?
+
+208
+00:09:38,764 --> 00:09:41,364
+Você é dono da tecnologia do seu produto,
+
+209
+00:09:41,264 --> 00:09:42,984
+ou só monta a dos outros?
+
+210
+00:09:44,084 --> 00:09:46,904
+E aquilo que você registrou ou prometeu,
+
+211
+00:09:47,184 --> 00:09:48,684
+você está usando de verdade?
+
+212
+00:09:49,991 --> 00:09:52,691
+E você, teve algum aparelho Gradiente?
+
+213
+00:09:53,251 --> 00:09:55,291
+Um mini system, um Atari,
+
+214
+00:09:55,751 --> 00:09:59,051
+um Phantom System? Conta aqui nos comentários.
+
+215
+00:10:00,651 --> 00:10:04,451
+E se inscreva no Vetor Estratégico para a próxima
+
+216
+00:10:04,351 --> 00:10:06,531
+história de uma gigante brasileira.
