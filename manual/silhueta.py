@@ -119,7 +119,7 @@ def pilula(c, s, x, y, tam=30, a=1.0, rgb=BR, cheia=False):
 
 def cabeca(c, t, B, pequeno, grande, t_grande=0.0, rgb_grande=BR, y=300):
     """título pequeno + PALAVRA-CHAVE enorme (aparece quando é dita)"""
-    s = 1 - p(t, B.dur - 0.3, 0.3)
+    s = 1.0
     txt(c, pequeno, W / 2, y - 95, 40, s * p(t, 0.0, 0.35), 700, espac=0.08)
     k = p(t, t_grande, 0.3)
     if k > 0:
@@ -131,24 +131,40 @@ def cabeca(c, t, B, pequeno, grande, t_grande=0.0, rgb_grande=BR, y=300):
 
 
 def saida(t, B):
-    return 1 - p(t, B.dur - 0.3, 0.3)
+    return 1.0   # v2: a transição deslizante substitui o fade de saída
 
 
 # ---------------------------------------------------------------- personagens e ícones (silhueta com brilho)
-def boneco(c, x, y=CHAO, s=1.0, a=1.0, rgb=BR, refl=True, deitado=False, glow=True):
-    """boneco 'pílula' sem rosto; y = chão (pés)"""
+def boneco(c, x, y=CHAO, s=1.0, a=1.0, rgb=BR, refl=True, deitado=False, glow=True, pose="baixo", t=0.0, capuz=False):
+    """boneco 'pílula' sem rosto, com braços; y = chão (pés). pose: baixo|cima|cabeca|aponta|segura|maos"""
     if a <= 0:
         return
+    resp = 1 + 0.012 * math.sin(t * 2.4)
+
+    def braco(cc, ox, ang, comp=92):
+        cc.save(); cc.translate(ox, -190); cc.rotate(ang)
+        cc.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-15, 0, 30, comp), 15, 15), paint(a, rgb))
+        cc.restore()
 
     def d(cc):
-        cc.save(); cc.translate(x, y); cc.scale(s, s)
+        cc.save(); cc.translate(x, y); cc.scale(s, s * resp)
         if deitado:
-            cc.rotate(-90); cc.translate(-0, -0)
+            cc.rotate(-90)
         pt = paint(a, rgb)
         cc.drawCircle(0, -255, 38, pt)
+        if capuz:
+            hp = skia.Path(); hp.addArc(skia.Rect.MakeXYWH(-50, -306, 100, 104), 180, 180); hp.lineTo(50, -240); hp.lineTo(-50, -240); hp.close()
+            cc.drawPath(hp, pt)
+            cc.drawCircle(0, -250, 24, paint(a, (0.05, 0.05, 0.06)))
         cc.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-52, -205, 104, 135), 46, 46), pt)
         cc.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-44, -95, 38, 95), 16, 16), pt)
         cc.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(6, -95, 38, 95), 16, 16), pt)
+        sw = 4 * math.sin(t * 2.0)
+        poses = {"baixo": (12 + sw, -12 - sw), "cima": (160 + sw, -160 - sw), "cabeca": (150, -150),
+                 "aponta": (12, -95), "segura": (40, -40), "maos": (55, -55)}
+        e, dd = poses.get(pose, poses["baixo"])
+        braco(cc, -50, e, 80 if pose == "cabeca" else 92)
+        braco(cc, 50, dd, 80 if pose == "cabeca" else 92)
         cc.restore()
     if glow:
         brilho(c, d, 20, 0.5 * a)
@@ -232,31 +248,152 @@ def reais(v, casas=0):
 
 
 # ---------------------------------------------------------------- montagem e render
+def montar(rot, nj):
+    bl = ex.montar(rot, nj)
+    narr = json.load(open(nj, encoding="utf-8")) if nj and os.path.exists(nj) else None
+    for B in bl:
+        if narr:
+            B.orig = [(a + 0.15, f + 0.15, w) for a, f, w in narr[B.i]["palavras"]]
+        else:
+            B.orig = [(a, f, w) for (a, f, _), w in zip(B.palavras, B.texto.split())]
+    return bl
+
+
 def carregar_cenas(nome):
     return importlib.import_module(nome)
 
 
-def quadro(blocos_, tg, CENAS):
+import random as _rnd
+_rnd.seed(3)
+POEIRA = [(_rnd.uniform(0, W), _rnd.uniform(0, H), _rnd.uniform(0.3, 1.0), _rnd.uniform(1.5, 3.5)) for _ in range(70)]
+TR = 0.32          # duração da transição entre blocos (s)
+
+
+def poeira(c, tg):
+    for x, y, v, r in POEIRA:
+        yy = (y - tg * 18 * v) % H
+        xx = x + 10 * math.sin(tg * 0.3 + y)
+        c.drawCircle(xx, yy, r, paint(0.10 * v))
+
+
+def camera(B, t, M):
+    """zoom lento contínuo + punch nas palavras-chave + deriva + tremor"""
+    z = 1.0 + 0.07 * clamp(t / max(B.dur, 0.1))
+    for w in getattr(M, "PUNCH", {}).get(B.i, []):
+        tp = B.T(w)
+        k = t - tp
+        if -0.05 < k < 0.9:
+            z += 0.09 * math.sin(clamp(k / 0.9) * math.pi) * (1 - clamp(k / 0.9) * 0.4)
+    dx = 14 * math.sin(t * 0.5 + B.i)
+    dy = 8 * math.sin(t * 0.37 + B.i * 2)
+    for w in getattr(M, "TREME", {}).get(B.i, []):
+        k = t - B.T(w)
+        if 0 <= k < 0.35:
+            amp = 18 * (1 - k / 0.35)
+            dx += amp * math.sin(k * 90); dy += amp * math.cos(k * 70)
+    return z, dx, dy
+
+
+def cena(c, B, t, M, offx=0.0):
+    z, dx, dy = camera(B, t, M)
+    c.save()
+    c.translate(W / 2 + dx + offx, CHAO * 0.75 + dy); c.scale(z, z); c.translate(-W / 2, -CHAO * 0.75)
+    M.CENAS[B.i](c, t, B)
+    c.restore()
+
+
+def grupos_legenda(B):
+    """divide as palavras do bloco em grupos de 1-2 (palavra longa ou pontuação fecha o grupo)"""
+    ws = getattr(B, "orig", None)
+    if not ws:
+        return []
+    out, g = [], []
+    for (a, f, w) in ws:
+        g.append((a, f, w))
+        if len(g) == 2 or len(w) > 9 or w[-1] in ".,:?!…":
+            out.append(g); g = []
+    if g:
+        out.append(g)
+    return out
+
+
+def legenda(c, B, t, M):
+    gs = getattr(B, "_grupos", None)
+    if gs is None:
+        gs = B._grupos = grupos_legenda(B)
+    atual = None
+    for i, g in enumerate(gs):
+        ini = g[0][0]
+        fim = gs[i + 1][0][0] if i + 1 < len(gs) else B.dur
+        if ini - 0.05 <= t < fim:
+            atual = (g, ini)
+    if not atual:
+        return
+    g, ini = atual
+    chaves = getattr(M, "CHAVES", set())
+    k = clamp((t - ini + 0.05) / 0.14)
+    esc = 1.25 - 0.25 * ease(k)
+    palavras = [w.strip(".,:;!?…\"“”") for (_, _, w) in g]
+    texto_ = " ".join(palavras).upper()
+    tam = caber(texto_, 84, W - 160, 900)
+    c.save(); c.translate(W / 2, 1585); c.scale(esc, esc)
+    x = -larg(texto_, tam, 900) / 2
+    for w in palavras:
+        cor = AM if norm(w) in chaves or any(ch.isdigit() for ch in w) else BR
+        txt(c, w.upper(), x, 0, tam, k, 900, rgb=cor, alinha="e", glow=8 if cor == AM else 0)
+        x += larg(w.upper() + " ", tam, 900)
+    c.restore()
+
+
+def quadro(blocos_, tg, M):
     surf = skia.Surface(W, H); c = surf.getCanvas()
     fundo(c, tg)
-    for B, f in zip(blocos_, CENAS):
+    poeira(c, tg)
+    for j, B in enumerate(blocos_):
         if B.t0 <= tg < B.t0 + B.dur:
-            f(c, tg - B.t0, B)
+            t = tg - B.t0
+            if t < TR and j > 0:
+                k = ease(t / TR)
+                P = blocos_[j - 1]
+                cena(c, P, P.dur - 0.05, M, offx=-W * 0.55 * k)
+                cena(c, B, t, M, offx=W * 0.55 * (1 - k))
+            else:
+                cena(c, B, t, M)
+            legenda(c, B, t, M)
             break
     return surf
 
 
-def render(blocos_, saida_mp4, CENAS):
+def render(blocos_, saida_mp4, M, k0=0, k1=None):
     total = sum(B.dur for B in blocos_)
-    n = int(total * FPS)
+    n = int(total * FPS) if k1 is None else k1
     proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
                              "-pix_fmt", "yuv420p", saida_mp4 + ".part.mp4"], stdin=subprocess.PIPE)
-    for k in range(n):
-        img = quadro(blocos_, k / FPS, CENAS).makeImageSnapshot()
+    for k in range(k0, n):
+        img = quadro(blocos_, k / FPS, M).makeImageSnapshot()
         proc.stdin.write(img.tobytes())
     proc.stdin.close(); proc.wait()
     os.replace(saida_mp4 + ".part.mp4", saida_mp4)
+    return total
+
+
+def render_paralelo(rot, nj, mod, bl, saida, partes=2):
+    total = sum(B.dur for B in bl)
+    n = int(total * FPS)
+    cortes = [n * i // partes for i in range(partes + 1)]
+    procs, arqs = [], []
+    for i in range(partes):
+        arq = f"{saida}.p{i}.mp4"; arqs.append(arq)
+        env = dict(os.environ, FAIXA=f"{cortes[i]},{cortes[i+1]}", SAIDA=arq)
+        procs.append(subprocess.Popen([sys.executable, os.path.abspath(__file__), rot, os.path.dirname(saida) or ".", mod] + ([nj] if nj else []), env=env))
+    for pr in procs:
+        pr.wait()
+    lst = saida + ".txt"
+    open(lst, "w").write("".join(f"file '{os.path.abspath(a)}'\n" for a in arqs))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", saida], check=True)
+    for a in arqs + [lst]:
+        os.remove(a)
     return total
 
 
@@ -265,12 +402,15 @@ if __name__ == "__main__":
     nj = sys.argv[4] if len(sys.argv) > 4 else None
     os.makedirs(pasta, exist_ok=True)
     M = carregar_cenas(mod)
-    bl = ex.montar(rot, nj)
+    bl = montar(rot, nj)
     if os.environ.get("QUADROS"):
         fr = [float(x) for x in os.environ.get("FR", "0.45,0.9").split(",")]
         for B in bl:
             for f in fr:
-                quadro(bl, B.t0 + B.dur * f, M.CENAS).makeImageSnapshot().save(f"{pasta}/q{B.i}_{int(f*100)}.png")
+                quadro(bl, B.t0 + B.dur * f, M).makeImageSnapshot().save(f"{pasta}/q{B.i}_{int(f*100)}.png")
         print("quadros ok", round(sum(B.dur for B in bl), 1))
+    elif os.environ.get("FAIXA"):
+        k0, k1 = (int(v) for v in os.environ["FAIXA"].split(","))
+        render(bl, os.environ["SAIDA"], M, k0, k1)
     else:
-        print("video", render(bl, f"{pasta}/video_mudo.mp4", M.CENAS))
+        print("video", render_paralelo(rot, nj, mod, bl, f"{pasta}/video_mudo.mp4"))
