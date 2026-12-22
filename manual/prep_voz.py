@@ -9,7 +9,8 @@ import sys
 import numpy as np
 from scipy.io import wavfile
 
-PAUSA_MAX, PAUSA_NOVA = 0.32, 0.20
+PAUSA_MAX = float(os.environ.get("PAUSA_MAX", 0.32))
+PAUSA_NOVA = float(os.environ.get("PAUSA_NOVA", 0.20))
 
 
 def main(nj, pw, oj, ow, tempo=1.07, pitch=0.95):
@@ -62,8 +63,9 @@ def main(nj, pw, oj, ow, tempo=1.07, pitch=0.95):
         tmp = os.path.join(ow, "_tmp.wav")
         wavfile.write(tmp, sr, y.astype(np.float32))
         saida = os.path.join(ow, os.path.basename(arq))
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af",
-                        f"rubberband=tempo={tempo}:pitch={pitch}:formant=shifted", saida], check=True)
+        af = (f"rubberband=tempo={tempo}:pitch={pitch}:formant=shifted"
+              if (tempo != 1 or pitch != 1) else "anull")  # 1/1 = voz natural, sem processamento
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-af", af, saida], check=True)
         os.remove(tmp)
         sr2, z = wavfile.read(saida)
         b["palavras"] = [[round(mapa(a), 4), round(mapa(f), 4), w] for a, f, w in b["palavras"]]

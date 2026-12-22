@@ -93,8 +93,8 @@ def main(rot, pasta, nj, mod):
     mus = mr.fade(mus * env, 0.6, 2.0) * 0.8
     vb, sb, mb = f"{pasta}/v.wav", f"{pasta}/s.wav", f"{pasta}/m.wav"
     wavfile.write(vb, SR, voz); wavfile.write(sb, SR, fx); wavfile.write(mb, SR, np.stack([mus, mus], 1).astype(np.float32))
-    filt = ("[0:a]afftdn=nr=10:nf=-40,highpass=f=70,equalizer=f=3000:t=q:w=1.2:g=2.5,"
-            "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=180[vz];"
+    filt = ("[0:a]highpass=f=60,bass=g=2:f=160,equalizer=f=3000:t=q:w=1.5:g=1,"
+            "acompressor=threshold=-18dB:ratio=1.8:attack=15:release=250[vz];"
             "[2:a]volume=0.16[mus];[vz]asplit[v1][v2];[mus][v2]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[musd];"
             "[1:a]volume=0.85[fx];"
             f"[v1][fx][musd]amix=inputs=3:normalize=0:duration=first,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.2:LRA=11[a]")
