@@ -1,0 +1,202 @@
+[
+ {
+  "arquivo": "2027-01-09a-por-que-codigo-barras.md",
+  "slug": "codigo-barras",
+  "data": "09/01/2027",
+  "hora": "10:00",
+  "titulo": "Por que o código de barras começa com 789?",
+  "palavras": 75
+ },
+ {
+  "arquivo": "2027-01-09b-por-que-cartao-16.md",
+  "slug": "cartao-16",
+  "data": "09/01/2027",
+  "hora": "12:00",
+  "titulo": "Por que o cartão tem 16 números?",
+  "palavras": 67
+ },
+ {
+  "arquivo": "2027-01-09c-por-que-elevador-espelho.md",
+  "slug": "elevador-espelho",
+  "data": "09/01/2027",
+  "hora": "16:00",
+  "titulo": "Por que o elevador tem espelho?",
+  "palavras": 61
+ },
+ {
+  "arquivo": "2027-01-09d-por-que-fatura-fecha.md",
+  "slug": "fatura-fecha",
+  "data": "09/01/2027",
+  "hora": "19:00",
+  "titulo": "Por que a fatura do cartão fecha antes do vencimento?",
+  "palavras": 75
+ },
+ {
+  "arquivo": "2027-01-09e-por-que-ir-5-mil.md",
+  "slug": "ir-5-mil",
+  "data": "09/01/2027",
+  "hora": "21:00",
+  "titulo": "Por que quem ganha até R$ 5 mil ainda pode ter que declarar o IR?",
+  "palavras": 84
+ },
+ {
+  "arquivo": "2027-01-10a-por-que-material-890.md",
+  "slug": "material-890",
+  "data": "10/01/2027",
+  "hora": "10:00",
+  "titulo": "Por que o mesmo material escolar pode custar até 890% mais?",
+  "palavras": 82
+ },
+ {
+  "arquivo": "2027-01-10b-por-que-bic-furo.md",
+  "slug": "bic-furo",
+  "data": "10/01/2027",
+  "hora": "12:00",
+  "titulo": "Por que a tampa da caneta Bic tem um furo?",
+  "palavras": 71
+ },
+ {
+  "arquivo": "2027-01-10c-por-que-pix-noite.md",
+  "slug": "pix-noite",
+  "data": "10/01/2027",
+  "hora": "16:00",
+  "titulo": "Por que o Pix tem limite de mil reais à noite?",
+  "palavras": 78
+ },
+ {
+  "arquivo": "2027-01-10d-por-que-altura-olhos.md",
+  "slug": "altura-olhos",
+  "data": "10/01/2027",
+  "hora": "19:00",
+  "titulo": "Por que o produto mais caro fica na altura dos olhos?",
+  "palavras": 68
+ },
+ {
+  "arquivo": "2027-01-10e-por-que-iof-exterior.md",
+  "slug": "iof-exterior",
+  "data": "10/01/2027",
+  "hora": "21:00",
+  "titulo": "Por que a compra em site estrangeiro tem 3,5% a mais?",
+  "palavras": 81
+ },
+ {
+  "arquivo": "2027-01-11a-por-que-centavo.md",
+  "slug": "centavo",
+  "data": "11/01/2027",
+  "hora": "10:00",
+  "titulo": "Por que a moeda de 1 centavo sumiu?",
+  "palavras": 74
+ },
+ {
+  "arquivo": "2027-01-11b-por-que-janela-aviao.md",
+  "slug": "janela-aviao",
+  "data": "11/01/2027",
+  "hora": "12:00",
+  "titulo": "Por que a janela do avião é redonda?",
+  "palavras": 62
+ },
+ {
+  "arquivo": "2027-01-11c-por-que-preco-ancora.md",
+  "slug": "preco-ancora",
+  "data": "11/01/2027",
+  "hora": "16:00",
+  "titulo": "Por que a loja mostra o preço 'de' riscado?",
+  "palavras": 75
+ },
+ {
+  "arquivo": "2027-01-11d-por-que-lupa-rotulo.md",
+  "slug": "lupa-rotulo",
+  "data": "11/01/2027",
+  "hora": "19:00",
+  "titulo": "Por que tem uma lupa preta na embalagem?",
+  "palavras": 72
+ },
+ {
+  "arquivo": "2027-01-11e-por-que-impressora.md",
+  "slug": "impressora",
+  "data": "11/01/2027",
+  "hora": "21:00",
+  "titulo": "Por que a impressora é barata e a tinta é tão cara?",
+  "palavras": 73
+ },
+ {
+  "arquivo": "2027-01-12a-por-que-nota-200.md",
+  "slug": "nota-200",
+  "data": "12/01/2027",
+  "hora": "10:00",
+  "titulo": "Por que a nota de 200 tem um lobo-guará?",
+  "palavras": 65
+ },
+ {
+  "arquivo": "2027-01-12b-por-que-cerveja-marrom.md",
+  "slug": "cerveja-marrom",
+  "data": "12/01/2027",
+  "hora": "12:00",
+  "titulo": "Por que a garrafa de cerveja é marrom?",
+  "palavras": 66
+ },
+ {
+  "arquivo": "2027-01-12c-por-que-jeans-bolsinho.md",
+  "slug": "jeans-bolsinho",
+  "data": "12/01/2027",
+  "hora": "16:00",
+  "titulo": "Por que a calça jeans tem um bolsinho pequeno?",
+  "palavras": 55
+ },
+ {
+  "arquivo": "2027-01-12d-por-que-caixa-impulso.md",
+  "slug": "caixa-impulso",
+  "data": "12/01/2027",
+  "hora": "19:00",
+  "titulo": "Por que o chocolate fica bem do lado do caixa?",
+  "palavras": 65
+ },
+ {
+  "arquivo": "2027-01-12e-por-que-tomada-3-pinos.md",
+  "slug": "tomada-3-pinos",
+  "data": "12/01/2027",
+  "hora": "21:00",
+  "titulo": "Por que a tomada brasileira tem 3 pinos?",
+  "palavras": 66
+ },
+ {
+  "arquivo": "2027-01-13a-por-que-pneu-preto.md",
+  "slug": "pneu-preto",
+  "data": "13/01/2027",
+  "hora": "10:00",
+  "titulo": "Por que o pneu é preto?",
+  "palavras": 62
+ },
+ {
+  "arquivo": "2027-01-13b-por-que-qwerty.md",
+  "slug": "qwerty",
+  "data": "13/01/2027",
+  "hora": "12:00",
+  "titulo": "Por que o teclado não está em ordem alfabética?",
+  "palavras": 62
+ },
+ {
+  "arquivo": "2027-01-13c-por-que-garrafa-pet.md",
+  "slug": "garrafa-pet",
+  "data": "13/01/2027",
+  "hora": "16:00",
+  "titulo": "Por que o fundo da garrafa de refrigerante tem 5 pés?",
+  "palavras": 57
+ },
+ {
+  "arquivo": "2027-01-13d-por-que-queijo-buracos.md",
+  "slug": "queijo-buracos",
+  "data": "13/01/2027",
+  "hora": "19:00",
+  "titulo": "Por que o queijo suíço tem buracos?",
+  "palavras": 65
+ },
+ {
+  "arquivo": "2027-01-13e-por-que-tenis-furo.md",
+  "slug": "tenis-furo",
+  "data": "13/01/2027",
+  "hora": "21:00",
+  "titulo": "Por que o tênis tem um furo a mais no cadarço?",
+  "palavras": 65
+ }
+]
