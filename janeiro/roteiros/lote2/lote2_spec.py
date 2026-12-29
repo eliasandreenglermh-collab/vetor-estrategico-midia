@@ -23,7 +23,7 @@ VIS = {
  "material-890": ("MATERIAL", "ESCOLAR", ["sacola", "lupa", "calendario:JAN/2027"], ["oitocentos", "procon", "janeiro"], "por"),
  "bic-furo": ("A TAMPA", "DA CANETA", ["lupa", "cruz", "check"], ["furinho", "furo", "mil"], "por"),
  "pix-noite": ("PIX", "À NOITE", ["celular:PIX", "banco", "relogio"], ["mil", "golpes", "dez"], "por"),
- "altura-olhos": ("NA ALTURA", "DOS OLHOS", ["carrinho", "etiqueta:LUGAR VIP", "seta_desce"], ["altura", "ali", "pagam"], "por"),
+ "altura-olhos": ("NA ALTURA", "DOS OLHOS", ["sacola", "etiqueta:LUGAR VIP", "seta_desce"], ["altura", "ali", "pagam"], "por"),
  "iof-exterior": ("COMPRA", "DE FORA", ["cartao", "porcento:3,5%", "caixa"], ["tres", "iof", "cem"], "por"),
  "centavo": ("A MOEDA DE", "1 CENTAVO", ["moedas", "x", "check"], ["centavo", "caro", "valendo"], "por"),
  "janela-aviao": ("JANELA", "DO AVIÃO", ["aviao", "x", "check"], ["redonda", "cinquenta", "curva"], "por"),
@@ -59,12 +59,12 @@ def spec_for(slug):
               "expr": [(g[0], "susto"), (gq, "duvida")], "bracos_em": [(g[0], "cabeca")],
               "px": CX - 270, "treme": [g[0]], "chaves": [g[0]]})
     t, rot, big, txt = bl[1]
-    B.append({"tipo": "objeto", "bg": BG[1], "gatilho": g[1], "icone": ic[1], "ikw": kw[1], "tam_etq": min(62, int(980 / max(len(big), 1))),
+    B.append({"tipo": "objeto", "bg": BG[1], "gatilho": norm(txt.split()[0])[:4], "icone": ic[1], "ikw": kw[1], "tam_etq": min(62, int(980 / max(len(big), 1))),
               "titulo": [[(rot.upper(), BRANCO)]], "ix": CX + 170, "iy": 790, "is": 1.25,
               "etiquetas": [(g[1], big, AMARELO, CX + 150, 1160)],
               "expr": [(g[1], "esperto")], "bracos_em": [(g[1], "aponta")], "px": CX - 340, "ps": 0.85, "chaves": [g[1]]})
     t, rot, big, txt = bl[2]
-    B.append({"tipo": "objeto", "bg": BG[3], "gatilho": g[2], "icone": ic[2], "ikw": kw[2], "tam_etq": min(72, int(1000 / max(len(big), 1))),
+    B.append({"tipo": "objeto", "bg": BG[3], "gatilho": norm(txt.split()[0])[:4], "icone": ic[2], "ikw": kw[2], "tam_etq": min(72, int(1000 / max(len(big), 1))),
               "titulo": [[(rot.upper(), BRANCO)]], "ix": CX + 170, "iy": 790, "is": 1.25,
               "etiquetas": [(g[2], big, VERMELHO, CX + 150, 1180)],
               "expr": [(g[2], "bravo")], "bracos_em": [(g[2], "aponta")],
