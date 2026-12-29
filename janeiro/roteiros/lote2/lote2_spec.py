@@ -38,7 +38,7 @@ VIS = {
  "pneu-preto": ("O PNEU", "É PRETO", ["carro", "engrenagem", "check"], ["brancos", "carbono", "resistente"], "por"),
  "qwerty": ("SEU TECLADO", "QWERTY", ["celular:QWERTY", "engrenagem", "x"], ["teclado", "maquinas", "sumiu"], "por"),
  "garrafa-pet": ("O FUNDO", "DA GARRAFA", ["etiqueta:5 PÉS", "seta_sobe", "check"], ["cinco", "gas", "pezinhos"], "por"),
- "queijo-buracos": ("QUEIJO", "SUÍÇO", ["prato", "lixo_ar", "check"], ["buracos", "gas", "feno"], "por"),
+ "queijo-buracos": ("QUEIJO", "SUÍÇO", ["prato", "lupa", "check"], ["buracos", "gas", "feno"], "por"),
  "tenis-furo": ("O FURO", "DO TÊNIS", ["etiqueta:+1 FURO", "check", "check"], ["furo", "travar", "escorregar"], "serve"),
 }
 
